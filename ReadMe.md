@@ -1,173 +1,115 @@
-# Okul Etkinlik Bilgi Sistemi
+# 🎓 School Event Management System
 
-## Proje Hakkında
-
-Okul Etkinlik Bilgi Sistemi, üniversitelerde düzenlenen etkinliklerin dijital ortamda yönetilebilmesi amacıyla geliştirilmiş web tabanlı bir otomasyon sistemidir.
-
-Sistem, yönetici ve öğrenci olmak üzere iki farklı kullanıcı rolüne sahiptir.
-
-- **Yönetici (Admin)** etkinlikleri ekleyebilir, güncelleyebilir, silebilir ve sistem istatistiklerini görüntüleyebilir.
-- **Öğrenci** ise etkinlikleri inceleyebilir, etkinliklere katılabilir ve katıldığı etkinlikler hakkında görüş bildirebilir.
-
-Bu proje, kullanıcı dostu arayüzü sayesinde etkinlik yönetimini daha hızlı ve düzenli hale getirmeyi amaçlamaktadır.
+A web-based School Event Management System developed using **PHP, HTML, CSS, JavaScript, Bootstrap, and MySQL**. The system enables administrators to manage events efficiently while allowing students to browse events, participate, and submit feedback.
 
 ---
 
-# 🚀 Proje Özellikleri
+##  Features
 
-## 👨‍💼 Yönetici Paneli
+###  Admin Panel
+- Secure login
+- Add new events
+- Edit existing events
+- Delete events
+- View all events
+- View participant information
+- View student feedback
+- Event statistics and reports
 
-- Güvenli giriş sistemi
-- Etkinlik ekleme
-- Etkinlik güncelleme
-- Etkinlik silme
-- Etkinlik listeleme
-- Katılımcıları görüntüleme
-- Öğrenci görüşlerini görüntüleme
-- Etkinlik istatistikleri
-- Grafiksel raporlama
-
----
-
-## 👨‍🎓 Öğrenci Paneli
-
-- Sistemdeki tüm etkinlikleri görüntüleme
-- Etkinliklere katılım sağlama
-- Katıldığı etkinlikleri görüntüleme
-- Etkinlik hakkında görüş yazma
-- Güvenli çıkış yapma
+###  Student Panel
+- Browse all available events
+- Join events
+- View joined events
+- Submit feedback after participation
+- Secure logout
 
 ---
 
-# 🛠 Kullanılan Teknolojiler
+##  Technologies Used
 
 - PHP
 - CSS
 - MySQL
-- XAMPP
-- phpMyAdmin
-
----
-
-# Veritabanı
-
-Proje MySQL veritabanı kullanmaktadır.
-
-Veritabanı içerisinde;
-
-- Kullanıcılar
-- Etkinlikler
-- Katılımlar
-- Görüşler
-
-tabloları bulunmaktadır.
-
----
-
-# Uygulama Ekran Görüntüleri
-
-## Giriş Ekranı
-
-*(Buraya login ekranı eklenecek.)*
-
----
-
-## Yönetici Paneli
-
-*(Buraya admin paneli ekran görüntüsü eklenecek.)*
-
----
-
-## Etkinlik Yönetimi
-
-*(Buraya etkinlik ekleme/listeleme ekranı eklenecek.)*
-
----
-
-## Öğrenci Paneli
-
-*(Buraya öğrenci paneli ekranı eklenecek.)*
-
----
-
-## Katıldığım Etkinlikler
-
-*(Buraya katıldığım etkinlikler ekranı eklenecek.)*
 
 ---
 
 
-#  Kurulum
 
-1. XAMPP programını çalıştırın.
-2. Apache ve MySQL servislerini başlatın.
-3. Proje klasörünü **htdocs** içerisine kopyalayın.
-4. phpMyAdmin üzerinden veritabanını oluşturun.
-5. `etkinlik_sistemi.sql` dosyasını içe aktarın.
-6. Tarayıcıdan aşağıdaki adresi açın.
+##  Login Screen
 
-```
-http://localhost/etkinlik_BilgiSistemi/
+![Login Screen](images/giris.png)
+
+---
+
+##  Admin Dashboard
+
+![Admin Dashboard](images/admin_panel.png)
+
+---
+
+
+##  Event List
+
+![Event List](images/tümEtkinlikler.png)
+
+
+---
+
+##  Student Panel
+
+![Student Panel](images/ogrenci_panel.png)
+
+---
+
+##  Joined Events
+
+![Joined Events](images/katildiklarim.png)
+
+---
+
+
+
+
+# 🚀 Installation
+
+1. Install **XAMPP**.
+2. Start **Apache** and **MySQL**.
+3. Copy the project folder into the `htdocs` directory.
+4. Import the database file into **phpMyAdmin**.
+5. Open your browser and navigate to:
+
+```text
+(http://localhost/Okul-Etkinlik-Bilgi-Sistemi/source/index.php)
 ```
 
 ---
 
-# Test Kullanıcıları
+# 🗄️ Database
 
-### Yönetici
-
-**Kullanıcı Adı**
-
-```
-admin
-```
-
-**Şifre**
-
-```
-12345
-```
+Import the SQL file located in the **database** folder before running the project.
 
 ---
 
-#  Proje Yapısı
 
-```
-Okul-Etkinlik-Bilgi-Sistemi
-│
-├── admin/
-├── ogrenci/
-├── css/
-├── js/
-├── images/
-├── docs/
-├── database/
-├── index.php
-└── README.md
-```
+
+
+
+# Project Purpose
+
+The aim of this project is to provide an efficient platform for managing university events, allowing administrators to organize activities while enabling students to participate and provide feedback through an intuitive web interface.
 
 ---
 
-#  Projenin Amacı
+#  Developer
 
-Bu proje;
+**Zeynep Doğan**
 
-- etkinlik yönetimini kolaylaştırmak,
-- öğrencilerin etkinliklere erişimini hızlandırmak,
-- katılım süreçlerini dijital ortama taşımak,
-- etkinlikler hakkında geri bildirim alınmasını sağlamak amacıyla geliştirilmiştir.
+Software Developer
+
+
+🔗 GitHub: https://github.com/zeyneepdoogan
 
 ---
 
-# 👩‍💻 Geliştirici
 
-Zeynep Doğan
-
-Bilgisayar Programcısı
-
-## İletişim
-
-GitHub: https://github.com/kullaniciadin
-
-LinkedIn: https://linkedin.com/in/kullaniciadin
 
